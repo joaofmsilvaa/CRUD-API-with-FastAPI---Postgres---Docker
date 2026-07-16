@@ -13,7 +13,7 @@ The API will be up in:
   http://localhost:8000/
 ```
 
-And the container in port 5432
+And the Postgres container in port 5432
 
 ## API Reference
 
